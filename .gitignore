@@ -6,7 +6,6 @@ startupco-iam-security-terraform.md
 *.tfstate.backup
 *.tfstate.lock.info
 .terraform/
-.terraform.lock.hcl
 terraform.tfvars
 *.auto.tfvars
 override.tf
@@ -17,3 +16,7 @@ override.tf.json
 *.key
 .env
 credentials
+
+# OS & editor noise
+.DS_Store
+*.tfplan
