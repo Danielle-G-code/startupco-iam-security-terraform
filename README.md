@@ -69,10 +69,10 @@ terraform destroy
 ![Analyst Custom Scoped Policy](docs/04-analyst-custom-scoped-policy.png)
 
 ### 5. First-Login Mandatory Password Rotation (`Dev-Harry`)
-![First Login Password Reset](docs/05-first-login-password-reset.png)
+![First Login Password Reset](docs/05-password-reset-first-login.png)
 
 ### 6. Live Force-MFA Guardrail Verification (`AccessDenied` Without MFA)
-![Live MFA Enforcement Test](docs/06-live-mfa-enforcement-test.png)
+![Live MFA Enforcement Test](docs/06-live-mfa-and-least-privilege-test.png)
 
 ---
 
