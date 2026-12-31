@@ -1,6 +1,5 @@
 # Custom EnforcedMFAPolicy attached to all four groups 
-# Kepps your force MFA security guardrail isolated in its own file so it is easy to audit and attach across all 4 groups
-# This is in the policies folder on github - no screenshot as code in there
+# Kepps the force MFA security guardrail isolated in its own file so it is easy to audit and attach across all 4 groups
 
 resource "aws_iam_policy" "enforced_mfa_policy" {
   name        = "EnforcedMFAPolicy"

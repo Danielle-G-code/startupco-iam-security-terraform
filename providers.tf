@@ -1,6 +1,4 @@
-# Terraform and AWS providers (using the sky-admin SSO profile in eu-west-2)
 # Tells Terraform to connect to AWS in eu-west-2 using sky-admin SSO credentials (therefore no hardcoded keys)
-# No.1 on console and screenshot 1 - root account lockdown and credential audit?
 
 # Defines Terraform configuration and required providers
 terraform { 

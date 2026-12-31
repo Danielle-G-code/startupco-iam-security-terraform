@@ -1,12 +1,4 @@
-# Four IAM groups, 10 console only users, assign users to groups and 14 character password policy 
-# Defines all human identities, group memeberships, console login profiles (with mandatory password reset) and account password rules
-# Step 3 and 4a in console plus screenshot 2
-# Also  links to variables.tf where the 10 users live
-
-
-# password policy with upper, lower, one number, one non alphnum charac, 
-# expire in 90days allow user to change own password and prevent reuse in last 5? 
-# Also add the EnforceMFA? C:\Users\danie\projects\startupco-iam-security-terraform\policies-mfa.tf
+# IAM user, group and password policy
 
 #Password policy
 resource "aws_iam_account_password_policy" "strict" {

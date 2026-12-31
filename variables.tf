@@ -1,11 +1,4 @@
 # Team user lists and scoped S3 bucket NAMES  
-# Stores reusable inputs (team memeber lists and bucket names in one place so you dont repeat strings across the code)
-# Step 2 on the console and proof 2 screenshot - where list the 10 individually and then add the scoped s3 bucket names (arns)
-# No need to actually crreate the buckets themselves jsut the names eg startupco-dev-assets (variables.tf)
-# example arn arn:aws:s3:::startupco-dev-assets (policies-team.tf) - create policy before bucket exists 
-# linked to iam-groups-users.tf 
-# when run terraform apply you will see the 10 users and 4 groups created
-
 
 # Varaibles 
 ## AWS region varaible for Terraform configuration

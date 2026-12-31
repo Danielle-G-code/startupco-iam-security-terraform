@@ -1,6 +1,4 @@
-# Verification: checked IAM sign-in URL and confirmed all 10 users/4 groups were created
-# Console sign in URL and created group/user summaries 
-# Prints your account sign in URL and created user/group summary in your terminal after terraform apply finishes
+# Prints the account sign in URL and created user/group summary in the terminal after terraform apply finishes
 
 # Get AWS account ID - no hardcoding account ID into GitHub
 data "aws_caller_identity" "current" {}
